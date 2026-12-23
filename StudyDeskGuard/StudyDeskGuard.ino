@@ -22,9 +22,9 @@
 */
 
 // ======================= 1. USER CONFIG =======================
-#define BLYNK_TEMPLATE_ID "TMPL3Mvu-tny0"
-#define BLYNK_TEMPLATE_NAME "Smart Study Desk Guard"
-#define BLYNK_AUTH_TOKEN "PEMhUR55uP7qhUYMwhx1sVY5d_WCd_RO"
+#define BLYNK_TEMPLATE_ID ""
+#define BLYNK_TEMPLATE_NAME ""
+#define BLYNK_AUTH_TOKEN ""
 #define BLYNK_PRINT Serial
 
 #include <ESP8266WiFi.h>
@@ -37,7 +37,7 @@
 // Fallback Wi-Fi (used if nothing was saved through the setup page; it is also
 // tried alternately with the saved one). Leave SSID "" to skip.
 const char* DEFAULT_SSID = "TECNO POVA 7 5G";
-const char* DEFAULT_PASS = "@Omkarp1";
+const char* DEFAULT_PASS = "";
 
 // Setup hotspot (password must be >= 8 chars, or "" for an open network)
 const char* AP_SSID = "StudyDesk-Setup";
