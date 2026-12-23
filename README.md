@@ -95,6 +95,3 @@ Traditional study aids—printed notes, browser tabs, or phone timers—compete 
 - Add a pin-by-pin wiring diagram and sample Serial Monitor output capture.
 - Support modular study profiles (focus intervals, topic checklists, or recap cues).
 - Add automated syntax/compile checks via GitHub Actions.
-```
-
-
